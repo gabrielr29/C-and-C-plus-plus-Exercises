@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # LeetCode en C++

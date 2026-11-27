@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🧮 C y C++ Exercises
+# C y C++ Exercises
 
 **Ejercicios de lógica y programación en C++, casi todos explicados paso a paso en mi blog de Hive.**
 *Logic and programming exercises in C++, most of them explained step by step on my Hive blog.*
@@ -9,50 +9,50 @@
 ![Hive](https://img.shields.io/badge/Hive-E31337?style=for-the-badge&logo=hive-blockchain&logoColor=white)
 ![Idioma](https://img.shields.io/badge/idioma-ES%20%7C%20EN-blue?style=for-the-badge)
 
-[📝 Mi blog en PeakD](https://peakd.com/@gabrielr29) · [🎓 Curso de C++ de AzulSchool](https://github.com/gabrielr29/Curso-profesional-de-C-AzulSchool) · [🧩 LeetCode](./LeetCode)
+[Mi blog en PeakD](https://peakd.com/@gabrielr29) · [Curso de C++ de AzulSchool](https://github.com/gabrielr29/Curso-profesional-de-C-AzulSchool) · [LeetCode](./LeetCode)
 
 </div>
 
 ---
 
-## 📖 Sobre este repositorio
+## Sobre este repositorio
 
 Aquí recopilo los ejercicios en C++ que he publicado en mi blog de Hive [@gabrielr29](https://peakd.com/@gabrielr29), además de algunas prácticas pequeñas que no llegaron a publicarse. Casi todas las publicaciones son bilingües **[ESP-ENG]**: explico el código, las ideas detrás de él y los errores que me encontré por el camino.
 
 > *This repository collects the C++ exercises I have published on my Hive blog [@gabrielr29](https://peakd.com/@gabrielr29), plus some small practices that never made it to a post. Most posts are bilingual **[ESP-ENG]**.*
 
-## 🧭 Ruta de aprendizaje sugerida
+## Ruta de aprendizaje sugerida
 
 Los ejercicios están ordenados como los fui aprendiendo. Si estás empezando, puedes seguir esta ruta; cada paso enlaza con la publicación donde explico el código.
 
-**1️⃣ Primeros pasos: entrada, salida y operaciones básicas**
+**1. Primeros pasos: entrada, salida y operaciones básicas**
 - [Calculador de edad básico](https://peakd.com/@gabrielr29/calculador-de-edad-basico-esp-eng-or-c)
 - [Inversor de números de tres cifras](https://peakd.com/@gabrielr29/inversor-de-numeros-de-tres-cifras-esp-eng-or-c)
 - [Calculadora de índice de masa corporal](https://peakd.com/@gabrielr29/calculadora-de-indice-de-masa-corporal-esp-eng-or-c)
 
-**2️⃣ Condicionales y ciclos**
+**2. Condicionales y ciclos**
 - [Comprobar si un número de dos cifras es primo](https://peakd.com/@gabrielr29/comprobar-si-un-numero-de-dos-cifras-es-primo-esp-eng-or-c)
 - [Comprobar si un número es capicúa](https://peakd.com/@gabrielr29/comprobar-si-un-numero-es-capicua-max-5-cifras-esp-eng-or-c)
 - [Calculadora de factoriales](https://peakd.com/@gabrielr29/calculadora-de-factoriales-or-c)
 - [Calculadora de divisores](https://peakd.com/@gabrielr29/calculadora-de-divisores-or-c)
 
-**3️⃣ Funciones y números aleatorios**
+**3. Funciones y números aleatorios**
 - [Dados digitales](https://peakd.com/@gabrielr29/dados-digitales-espeng-or-c)
 - [¿Dados otra vez? ¡Craps!](https://peakd.com/@gabrielr29/dados-otra-vez-craps-or-c)
 - [Serie Fibonacci](https://peakd.com/@gabrielr29/serie-fibonacci-or-c)
 
-**4️⃣ Retos más completos**
+**4. Retos más completos**
 - [Conversor de bases numéricas](https://peakd.com/@gabrielr29/conversor-de-bases-numericas-esp-eng-or-c)
 - [Graficando números en consola (0-3)](https://peakd.com/@gabrielr29/graficando-numeros-en-consola-0-3-esp-eng-or-c): primera entrega de la serie de gráficos en consola
 - [Programa multifunción (capicúa, perfecto o abundante)](https://peakd.com/@gabrielr29/programa-multifuncion-capicua-perfecto-o-abundante---esp-eng-or-c)
 
-**💡 Para aprender depurando:** [Errores extraños que inspiran ideas interesantes](https://peakd.com/@gabrielr29/errores-extranos-que-inspiran-ideas-interesantes-or-c)
+**Para aprender depurando:** [Errores extraños que inspiran ideas interesantes](https://peakd.com/@gabrielr29/errores-extranos-que-inspiran-ideas-interesantes-or-c)
 
-## 🗂️ Índice de ejercicios
+## Índice de ejercicios
 
 Cada archivo enlaza con su publicación. Donde aparece `—`, es una práctica sin publicación.
 
-### 🔢 Matemáticas y números
+### Matemáticas y números
 
 | Archivo | Publicación |
 |---|---|
@@ -68,7 +68,7 @@ Cada archivo enlaza con su publicación. Donde aparece `—`, es una práctica s
 | [Promediador.cpp](./Promediador.cpp) | — |
 | [PiramidePascal.cpp](./PiramidePascal.cpp) | — |
 
-### 📐 Geometría, salud y conversores
+### Geometría, salud y conversores
 
 | Archivo | Publicación |
 |---|---|
@@ -79,7 +79,7 @@ Cada archivo enlaza con su publicación. Donde aparece `—`, es una práctica s
 | [Conversor de Pulgadas a dm,cm,mm,m,.DM,HM,KM.cpp](./Conversor%20de%20Pulgadas%20a%20dm,cm,mm,m,.DM,HM,KM.cpp) | [Conversor de pulgadas a 7 unidades](https://peakd.com/@gabrielr29/conversor-de-pulgadas-a-7-unidades-distintas-esp-eng-or-c) |
 | [Conversor de sistema numerico.cpp](./Conversor%20de%20sistema%20numerico.cpp) | [Conversor de bases numéricas](https://peakd.com/@gabrielr29/conversor-de-bases-numericas-esp-eng-or-c) |
 
-### 🔤 Texto y datos
+### Texto y datos
 
 | Archivo | Publicación |
 |---|---|
@@ -89,14 +89,14 @@ Cada archivo enlaza con su publicación. Donde aparece `—`, es una práctica s
 | [Listado de proceres.cpp](./Listado%20de%20proceres.cpp) | [Fichas biográficas de próceres](https://peakd.com/@gabrielr29/fichas-biograficas-de-proceres-esp-eng-or-c) |
 | [Letrado.cpp](./Letrado.cpp) | — |
 
-### 🎲 Juegos
+### Juegos
 
 | Archivo | Publicación |
 |---|---|
 | [Dados aleatorios.cpp](./Dados%20aleatorios.cpp) | [Dados digitales](https://peakd.com/@gabrielr29/dados-digitales-espeng-or-c) |
 | [Juego Craps.cpp](./Juego%20Craps.cpp) | [¿Dados otra vez? ¡Craps!](https://peakd.com/@gabrielr29/dados-otra-vez-craps-or-c) |
 
-### 🎨 Gráficos en consola
+### Gráficos en consola
 
 Esta serie dibuja números y letras en la consola con la cabecera propia [`graficasletrasynumeros.h`](./graficasletrasynumeros.h).
 
@@ -109,11 +109,11 @@ Esta serie dibuja números y letras en la consola con la cabecera propia [`grafi
 | [PostÑPQRST.cpp](./Post%C3%91PQRST.cpp) | [Letras Ñ-T](https://peakd.com/@gabrielr29/graficando-letras-en-consola-iv-npqrst-or-c) |
 | [PostUVWXYZ.cpp](./PostUVWXYZ.cpp) | [Letras U-Z](https://peakd.com/@gabrielr29/graficando-letras-en-consola-v-uvwxyz-c-plus-plus) |
 
-## 🧩 LeetCode
+## LeetCode
 
 La carpeta [`LeetCode/`](./LeetCode) reúne mis soluciones a problemas de LeetCode, con comentarios en español e inglés. Entra a su [README](./LeetCode/README.md) para ver el detalle de cada problema.
 
-## ▶️ Cómo compilar y ejecutar
+## Cómo compilar y ejecutar
 
 Necesitas un compilador de C++ como [MinGW-w64 (g++)](https://www.mingw-w64.org/).
 
@@ -122,20 +122,20 @@ g++ "Calcular factorial.cpp" -o factorial
 ./factorial        # en Windows: factorial.exe
 ```
 
-> ⚠️ **Compatibilidad:** los ejercicios de gráficos en consola y algunos otros usan `<windows.h>` y `<conio.h>` (por ejemplo `gotoxy`), así que están pensados para **Windows**. Los ejercicios matemáticos y de texto compilan con cualquier compilador estándar.
+> **Compatibilidad:** los ejercicios de gráficos en consola y algunos otros usan `<windows.h>` y `<conio.h>` (por ejemplo `gotoxy`), así que están pensados para **Windows**. Los ejercicios matemáticos y de texto compilan con cualquier compilador estándar.
 
-## 🌐 Más contenido
+## Más contenido
 
-- 📝 Blog en PeakD: [@gabrielr29](https://peakd.com/@gabrielr29)
-- 🎓 Proyectos del curso de AzulSchool: [Curso-profesional-de-C-AzulSchool](https://github.com/gabrielr29/Curso-profesional-de-C-AzulSchool)
-- ☕ Ejercicios de Java: [Java-Exercises](https://github.com/gabrielr29/Java-Exercises)
-- 🐍 Ejercicios de Python: [Python-Exercises-](https://github.com/gabrielr29/Python-Exercises-)
-- 💼 LinkedIn: [gabriel-r-a4b071336](https://www.linkedin.com/in/gabriel-r-a4b071336)
+- Blog en PeakD: [@gabrielr29](https://peakd.com/@gabrielr29)
+- Proyectos del curso de AzulSchool: [Curso-profesional-de-C-AzulSchool](https://github.com/gabrielr29/Curso-profesional-de-C-AzulSchool)
+- Ejercicios de Java: [Java-Exercises](https://github.com/gabrielr29/Java-Exercises)
+- Ejercicios de Python: [Python-Exercises-](https://github.com/gabrielr29/Python-Exercises-)
+- LinkedIn: [gabriel-r-a4b071336](https://www.linkedin.com/in/gabriel-r-a4b071336)
 
 ---
 
 <div align="center">
 
-*Si algún ejercicio te sirvió, deja una ⭐ al repositorio o un comentario en la publicación correspondiente.*
+*Si algún ejercicio te sirvió, deja una estrella al repositorio o un comentario en la publicación correspondiente.*
 
 </div>
